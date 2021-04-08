@@ -1,5 +1,3 @@
-Welcome to the Azure-SQL-VM wiki!
-
 # MS SQL HA
 In a nutshell Microsoft SQL offers HA in an Active/Passive format using a stack of technologies. With the migration of MS SQL Server to Azure they have modified a number of these technologies to work in a cloud environment. Here are my ramblings, documentation, and scripts from of what I learned making MS SQL run on Azure VMs.
 
